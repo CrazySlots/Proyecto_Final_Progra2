@@ -1,0 +1,38 @@
+CREATE TABLE dbo.TablaPacientes (
+    IdPaciente INT NOT NULL PRIMARY KEY,
+    NombrePaciente VARCHAR(64) NOT NULL,
+    DPIPaciente INT NOT NULL,
+    FechaNacimiento VARCHAR(64) NOT NULL,
+    TelefonoPaciente INT NOT NULL,
+    DireccionPaciente VARCHAR(64) NOT NULL,
+    GeneroPaciente VARCHAR(64) NOT NULL,
+    TipoSangrePaciente VARCHAR(15) NOT NULL,
+    FechaDeIngresoPaciente VARCHAR(64) NOT NULL,
+    EstadoPaciente VARCHAR(64) NOT NULL
+);
+
+CREATE TABLE dbo.TablaCitasMedicas (
+    IdCita INT NOT NULL PRIMARY KEY,
+    IdPaciente INT NOT NULL,
+    FechaHoraCita VARCHAR(64) NOT NULL,
+    Especialidad VARCHAR(64) NOT NULL,
+    IdMedico INT NOT NULL,
+    EstadoCita VARCHAR(15) NOT NULL,
+    CONSTRAINT FK_Citas_Pacientes FOREIGN KEY (IdPaciente) REFERENCES dbo.Pacientes(IdPaciente),
+    CONSTRAINT FK_Citas_Medicos FOREIGN KEY (IdMedico) REFERENCES dbo.Medicos(IdMedico)
+);
+
+
+
+CREATE TABLE dbo.Pagos (
+    IdPago INT NOT NULL PRIMARY KEY,
+    IdPaciente INT NOT NULL,
+    IdConsulta INT NOT NULL,
+    FechaPago VARCHAR(64) NOT NULL,
+    MontoPagado DECIMAL(18,0) NOT NULL,
+    Estado VARCHAR(15) NOT NULL,
+    FormaPago VARCHAR(15) NOT NULL,
+    CONSTRAINT FK_Pagos_Pacientes FOREIGN KEY (IdPaciente) REFERENCES dbo.Pacientes(IdPaciente),
+    CONSTRAINT FK_Pagos_Consultas FOREIGN KEY (IdConsulta) REFERENCES dbo.Consultas(IdConsulta)
+);
+
