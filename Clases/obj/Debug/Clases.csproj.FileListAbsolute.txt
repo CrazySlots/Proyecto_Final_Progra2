@@ -1,0 +1,6 @@
+C:\Users\diegu\source\repos\ProyectoFinal\Clases\bin\Debug\Clases.dll
+C:\Users\diegu\source\repos\ProyectoFinal\Clases\bin\Debug\Clases.pdb
+C:\Users\diegu\source\repos\ProyectoFinal\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\diegu\source\repos\ProyectoFinal\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\diegu\source\repos\ProyectoFinal\Clases\obj\Debug\Clases.dll
+C:\Users\diegu\source\repos\ProyectoFinal\Clases\obj\Debug\Clases.pdb

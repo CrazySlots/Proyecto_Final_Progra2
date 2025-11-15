@@ -1,0 +1,11 @@
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\bin\Debug\Negocio.dll
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\bin\Debug\Negocio.pdb
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\bin\Debug\Clases.dll
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\bin\Debug\Datos.dll
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\bin\Debug\Clases.pdb
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\bin\Debug\Datos.pdb
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\obj\Debug\Negocio.csproj.Up2Date
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\obj\Debug\Negocio.dll
+C:\Users\diegu\source\repos\ProyectoFinal\Negocio\obj\Debug\Negocio.pdb
